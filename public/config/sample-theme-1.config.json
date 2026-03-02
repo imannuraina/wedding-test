@@ -1,0 +1,41 @@
+{
+  "themeName": "theme-1",
+  "title": "Natasya & Iskandar",
+  "person1": {
+    "fullName": "Nurul Natasya Binti Mansor",
+    "shortName": "Natasya",
+    "parents": "Mansor bin Din & Sofiah binti Ahmad"
+  },
+  "person2": {
+    "fullName": "Muhammad Iskandar Bin Hassan",
+    "shortName": "Iskandar"
+  },
+  "event": {
+    "date": "06 Disember 2025",
+    "startTime": "12:00 Tengah hari",
+    "endTime": "5:00 Petang"
+  },
+  "location": {
+    "venue": "Dewan Desa Keda Singkir",
+    "fullAddress": "Dewan Desa Keda Singkir, 06900 Yan, Kedah",
+    "googleMapsUrl": "https://maps.app.goo.gl/6RPhepYDJqBr3jVs8",
+    "wazeUrl": "https://waze.com/ul/hw1p2s3y0k"
+  },
+  "contacts": [
+    {
+      "name": "Mansor",
+      "title": "Ayah",
+      "phone": "+60196062435"
+    },
+    {
+      "name": "Sofiah",
+      "title": "Ibu",
+      "phone": "+60195354802"
+    },
+    {
+      "name": "Anisha",
+      "title": "Adik",
+      "phone": "+60175644808"
+    }
+  ]
+}
